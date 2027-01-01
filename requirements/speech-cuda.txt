@@ -45,7 +45,7 @@ nv-one-logger-training-telemetry==2.3.1
 omegaconf==2.4.0
 onnx==1.24.0
 overrides==7.7.0
-packaging==24.2
+packaging==26.4
 platformdirs==4.16.0
 pooch==1.9.0
 portalocker==4.5.0
